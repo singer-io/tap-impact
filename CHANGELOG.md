@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.1.3
+  * Classify API errors by HTTP status so empty or unexpected 403 response bodies raise `ImpactForbiddenError`.
+
 ## 2.1.2
   * Bump dependency versions [#39](https://github.com/singer-io/tap-impact/pull/39)
 
